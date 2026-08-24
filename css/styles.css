@@ -585,14 +585,14 @@ body {
 }
 
 /* Mensagens de erro */
-.erro {
+.mensagem-erro {
     color: var(--cor-erro);
     font-size: var(--tamanho-sm);
     margin-top: var(--espacamento-sm);
     display: none;
 }
 
-.form-group.erro .erro {
+.form-group.erro .mensagem-erro {
     display: block;
 }
 

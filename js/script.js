@@ -142,7 +142,7 @@ function validarEmail(email) {
  */
 function exibirErro(inputElement, mensagem) {
     const formGroup = inputElement.closest('.form-group');
-    const erroElement = formGroup.querySelector('.erro');
+    const erroElement = formGroup.querySelector('.mensagem-erro');
 
     formGroup.classList.add('erro');
     if (erroElement) {
@@ -156,7 +156,7 @@ function exibirErro(inputElement, mensagem) {
  */
 function removerErro(inputElement) {
     const formGroup = inputElement.closest('.form-group');
-    const erroElement = formGroup.querySelector('.erro');
+    const erroElement = formGroup.querySelector('.mensagem-erro');
 
     formGroup.classList.remove('erro');
     if (erroElement) {
