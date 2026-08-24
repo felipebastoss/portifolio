@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Configuração básica da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Felipe Bastos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header com menu de navegação -->
+    <header class="header">
+        <div class="container header-content">
+            <!-- Logo/Título -->
+            <div class="logo">
+                <h1>Felipe Bastos</h1>
+                <p class="subtitle">Desenvolvedor Mobile</p>
+            </div>
+
+            <!-- Botão do menu hamburger para dispositivos móveis -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Menu de navegação -->
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+                    <li><a href="#formacao" class="nav-link">Formação</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão de tema claro/escuro -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Seção: Sobre mim -->
+        <section id="sobre" class="section sobre-section">
+            <div class="container">
+                <h2>Sobre mim</h2>
+
+                <!-- Informações pessoais -->
+                <div class="sobre-content">
+                    <div class="sobre-text">
+                        <p>
+                            Olá! Meu nome é Felipe Bastos, sou um desenvolvedor mobile apaixonado por criar
+                            soluções mobile inovadoras e funcionais. Com experiência em desenvolvimento frontend mobile
+                            e backend,
+                            busco constantemente aprender novas tecnologias e melhores práticas de programação.
+                        </p>
+
+                        <p>
+                            Sou dedicado, criativo e trabalho bem em equipe. Gosto de enfrentar desafios técnicos
+                            e transformar ideias em realidade através do código limpo e bem documentado.
+                        </p>
+
+                        <!-- Informações pessoais -->
+                        <div class="info-pessoal">
+                            <h3>Informações Pessoais</h3>
+                            <ul>
+                                <li><strong>Nome:</strong> Felipe Bastos</li>
+                                <li><strong>Email:</strong> bastosfelipe96@gmail.com</li>
+                                <li><strong>Localização:</strong> Salvador, BA</li>
+                                <li><strong>Telefone:</strong> (71) 99242-2385</li>
+                            </ul>
+                        </div>
+
+                        <!-- Hobbies e interesses -->
+                        <div class="hobbies">
+                            <h3>Hobbies e Interesses</h3>
+                            <ul>
+                                <li>📚 Leitura de artigos técnicos sobre desenvolvimento mobile</li>
+                                <li>🎮 Desenvolvimento de pequenos projetos pessoais</li>
+                                <li>🏃 Exercícios físicos e esportes</li>
+                                <li>💡 Inovação e design de interfaces</li>
+                                <li>🤝 Contribuição para projetos open source</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Imagem de perfil-->
+                    <div class="sobre-image">
+                        <div class="profile-placeholder">
+                            <img src="imgs/profile.jpeg" alt="Imagem de perfil" class="placeholder-icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Formação -->
+        <section id="formacao" class="section formacao-section">
+            <div class="container">
+                <h2>Formação</h2>
+
+                <!-- Educação formal -->
+                <div class="formacao-content">
+                    <div class="formacao-category">
+                        <h3>Educação Formal</h3>
+
+                        <div class="formacao-item">
+                            <div class="formacao-header">
+                                <h4>Bacharelado em Sistemas de Informação</h4>
+                                <span class="formacao-periodo">2024 - Presente</span>
+                            </div>
+                            <p class="formacao-instituicao">UNINTER - Centro Universitário</p>
+                            <p class="formacao-descricao">
+                                Cursando bacharelado em Sistemas de Informação, com foco em desenvolvimento Mobile
+                                e gestão de projetos.
+                            </p>
+                        </div>
+
+                        <div class="formacao-item">
+                            <div class="formacao-header">
+                                <h4>Técnico em Eletrônica</h4>
+                                <span class="formacao-periodo">2014 - 2018</span>
+                            </div>
+                            <p class="formacao-instituicao">Instituto Federal da Bahia</p>
+                            <p class="formacao-descricao">
+                                Formação técnica em eletrônica, com ênfase em circuitos elétricos, eletrônica digital e
+                                sistemas de automação.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Idiomas -->
+                    <div class="formacao-category">
+                        <h3>Idiomas</h3>
+
+                        <div class="idioma-item">
+                            <div class="idioma-header">
+                                <span class="idioma-nome">Português</span>
+                                <span class="idioma-nivel">(Nativo)</span>
+                            </div>
+                            <div class="idioma-barra">
+                                <div class="idioma-progresso" style="width: 100%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="idioma-item">
+                            <div class="idioma-header">
+                                <span class="idioma-nome">Inglês</span>
+                                <span class="idioma-nivel">(Intermediário)</span>
+                            </div>
+                            <div class="idioma-barra">
+                                <div class="idioma-progresso" style="width: 75%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="idioma-item">
+                            <div class="idioma-header">
+                                <span class="idioma-nome">Espanhol</span>
+                                <span class="idioma-nivel">(Básico)</span>
+                            </div>
+                            <div class="idioma-barra">
+                                <div class="idioma-progresso" style="width: 40%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Habilidades técnicas -->
+                    <div class="formacao-category">
+                        <h3>Habilidades Técnicas</h3>
+
+                        <div class="habilidades-grid">
+                            <div class="habilidade-card">
+                                <h4>Mobile</h4>
+                                <ul>
+                                    <li>Flutter</li>
+                                    <li>Dart</li>
+                                    <li>Firebase</li>
+                                    <li>Design Responsivo</li>
+                                </ul>
+                            </div>
+
+                            <div class="habilidade-card">
+                                <h4>Backend</h4>
+                                <ul>
+                                    <li>C#</li>
+                                    <li>Python</li>
+                                    <li>Bancos de Dados</li>
+                                    <li>APIs RESTful</li>
+                                </ul>
+                            </div>
+
+                            <div class="habilidade-card">
+                                <h4>Ferramentas</h4>
+                                <ul>
+                                    <li>Git & GitHub</li>
+                                    <li>VS Code</li>
+                                    <li>NPM</li>
+                                    <li>Figma</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Portfólio -->
+        <section id="portfolio" class="section portfolio-section">
+            <div class="container">
+                <h2>Portfólio</h2>
+
+                <p class="portfolio-intro">
+                    Aqui estão alguns dos projetos que desenvolvi. Clique nos links para ver mais detalhes.
+                </p>
+
+                <!-- Grid de projetos -->
+                <div class="projetos-grid">
+                    <!-- Projeto 1 -->
+                    <div class="projeto-card">
+                        <div class="projeto-imagem">
+
+                            <img src="imgs/minha_sorte.png" alt="Imagem do projeto Minha Sorte">
+
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Minha Sorte</h3>
+                            <p class="projeto-descricao">
+                                App de sorteio de números, permitindo ao usuário gerar números aleatórios para loterias
+                                e jogos de azar. Além de permitir salvar os palpites gerados e acompanhar os resultados
+                                dos sorteios.
+                            </p>
+                            <div class="projeto-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Dart</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">C#</span>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=br.com.minhasorte.minha_sorte_app&hl=pt_BR"
+                                class="projeto-link" target="_blank">
+                                Ver Projeto →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 2 -->
+                    <div class="projeto-card">
+                        <div class="projeto-imagem">
+                            <img src="imgs/duofin.png" alt="Imagem do projeto DuoFin">
+
+                        </div>
+                        <div class="projeto-info">
+                            <h3>DuoFin</h3>
+                            <p class="projeto-descricao">
+                                Aplicativo de finanças pessoais que ajuda os usuários a gerenciar suas despesas e
+                                receitas, oferecendo gráficos e relatórios detalhados para melhor controle financeiro.
+                            </p>
+                            <div class="projeto-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Dart</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">C#</span>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.duofin.duo_fin&hl=pt_BR"
+                                class="projeto-link" target="_blank">
+                                Ver Projeto →
+                            </a>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Contato -->
+        <section id="contato" class="section contato-section">
+            <div class="container">
+                <h2>Contato</h2>
+
+                <p class="contato-intro">
+                    Tem alguma dúvida ou quer trabalhar comigo? Preencha o formulário abaixo e entrarei em contato em
+                    breve!
+                </p>
+
+                <!-- Informações de contato -->
+                <div class="contato-info">
+                    <div class="info-item">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:bastosfelipe96@gmail.com">bastosfelipe96@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p><a href="tel:+5571992422385">(71) 99242-2385</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Salvador, BA - Brasil</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">🔗</span>
+                        <div>
+                            <h4>Redes Sociais</h4>
+                            <p>
+                                <a href="https://github.com/felipebastoss" target="_blank">GitHub</a> |
+                                <a href="https://linkedin.com/in/felipebastosss" target="_blank">LinkedIn</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de contato -->
+                <form id="contatoForm" class="formulario-contato">
+                    <!-- Campo Nome -->
+                    <div class="form-group">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        <span class="erro" id="erroNome"></span>
+                    </div>
+
+                    <!-- Campo Email -->
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                        <span class="erro" id="erroEmail"></span>
+                    </div>
+
+                    <!-- Campo Assunto -->
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" name="assunto" placeholder="Assunto do seu contato">
+                    </div>
+
+                    <!-- Campo Mensagem -->
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui"
+                            required></textarea>
+                        <span class="erro" id="erroMensagem"></span>
+                    </div>
+
+                    <!-- Botão Enviar -->
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+
+                <!-- Modal de confirmação -->
+                <div id="modalConfirmacao" class="modal">
+                    <div class="modal-conteudo">
+                        <span class="modal-fechar">&times;</span>
+                        <h3>✓ Mensagem Enviada com Sucesso!</h3>
+                        <p>Obrigado por entrar em contato! Responderei sua mensagem em breve.</p>
+                        <button class="btn-modal-fechar">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Felipe Bastos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
